@@ -1,0 +1,11 @@
+.layout {
+  display: flex;
+  height: calc(100vh - 64px); // adjust if header height differs
+}
+
+.content {
+  flex: 1;
+  padding: 24px;
+  overflow-x: hidden;
+  background: #f9fafb;
+}

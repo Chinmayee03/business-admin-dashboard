@@ -1,0 +1,15 @@
+<div class="kpi-card">
+  <div class="kpi-header">
+    <span>{{ title }}</span>
+    <span class="material-icons">{{ icon }}</span>
+  </div>
+
+  <div class="kpi-value">{{ value }}</div>
+
+  <div class="kpi-footer">
+    <span class="trend" [ngClass]="trend">
+      {{ trend === "up" ? "▲" : "▼" }} {{ percentage }}
+    </span>
+    <span class="subtitle">{{ subtitle }}</span>
+  </div>
+</div>

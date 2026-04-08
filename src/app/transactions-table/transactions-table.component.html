@@ -1,0 +1,27 @@
+<div class="table-card">
+  <h3>Recent Transactions</h3>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Customer</th>
+        <th>Amount</th>
+        <th>Status</th>
+        <th>Date</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr *ngFor="let tx of transactions">
+        <td>{{ tx.customer }}</td>
+        <td>{{ tx.amount }}</td>
+        <td>
+          <span class="status" [ngClass]="tx.status.toLowerCase()">
+            {{ tx.status }}
+          </span>
+        </td>
+        <td>{{ tx.date }}</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
